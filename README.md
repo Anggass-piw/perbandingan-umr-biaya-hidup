@@ -1,6 +1,12 @@
 # perbandingan-umr-biaya-hidup
 
+![Language](https://img.shields.io/badge/Language-HTML-E34F26?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Ekonomi%20%26%20UMKM-EC4899?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Perbandingan UMK dengan biaya hidup bulanan per provinsi: rasio kecukupan, surplus/defisit, peringkat, dan peta interaktif Plotly.
+
+![Preview perbandingan-umr-biaya-hidup](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -36,3 +42,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
